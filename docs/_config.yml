@@ -28,11 +28,11 @@ heading_anchors: true
 
 aux_links:
   "GitHub":
-    - "https://github.com/Godgift-care/sci-healthcare-contracts"
+    - "https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts"
 
 nav_external_links:
   - title: Contracts repo
-    url: https://github.com/Godgift-care/sci-healthcare-contracts
+    url: https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts
   - title: Backend repo
     url: https://github.com/Godgift-care/sci-healthcare-backend
   - title: Frontend repo

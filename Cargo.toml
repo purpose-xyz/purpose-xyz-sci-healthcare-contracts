@@ -18,7 +18,7 @@ edition = "2021"
 # has the policy for raising it.
 rust-version = "1.96"
 license = "Apache-2.0"
-repository = "https://github.com/Godgift-care/sci-healthcare-contracts"
+repository = "https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts"
 
 [workspace.dependencies]
 soroban-sdk = "29.0.1"

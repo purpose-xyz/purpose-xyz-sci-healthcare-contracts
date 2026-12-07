@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 #
-# Deploys the SCI Healthcare contracts in dependency order and wires them
+# Deploys the purpose-xyz-sci-healthcare-contracts in dependency order and wires them
 # together. Prints a copy-pasteable environment block at the end.
 #
 # Usage:  ./scripts/deploy.sh [network] [--force] [--dry-run]

@@ -33,22 +33,22 @@ exists to prevent, reintroduced one layer up.
 `settle` and `refund` take no actor argument, call no `require_auth()`, and
 enforce eligibility from stored state and ledger time only:
 
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::settle`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L553)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::settle`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L553)
   requires status `Attested` and `timestamp >= dispute_deadline`, then pays
   through `pay_out`.
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::refund`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L581)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::refund`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L581)
   compares the clock with `refundable_at_for` and pays through `pay_back`.
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::refundable_at`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L818)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::refundable_at`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L818)
   publishes the same deadline as a view, so a keeper can plan without
   simulating.
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::pay_out`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1183)
-  and [`pay_back`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1286)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::pay_out`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1183)
+  and [`pay_back`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1286)
   send only to addresses stored on the voucher, never to the caller.
 - The rule is pinned twice in tests: `settlement_is_permissionless` runs
   `settle` with no auth context at
-  [line 1308](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L1308),
+  [line 1308](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L1308),
   and the authorisation matrix in
-  [`authorisation_matrix_matches_every_public_function`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L3060)
+  [`authorisation_matrix_matches_every_public_function`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L3060)
   records both rows as `Auth::Free("none (permissionless)")`, so adding a
   `require_auth()` to either call fails CI.
 

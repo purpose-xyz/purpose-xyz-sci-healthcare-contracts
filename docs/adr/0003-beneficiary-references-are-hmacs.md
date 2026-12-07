@@ -44,15 +44,15 @@ beneficiary_ref = HMAC-SHA256(key, lowercase(trim(identifier)))
   (`createHmac('sha256', key)` in Node, the equivalent Web Crypto import in the
   browser), with `generateBeneficiaryKey` producing a random key per patient.
 - The contract stores the 32 bytes opaquely and never tries to interpret them:
-  [`contracts/voucher/src/types.rs` — `Voucher::beneficiary_ref`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/types.rs#L41)
+  [`contracts/voucher/src/types.rs` — `Voucher::beneficiary_ref`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/types.rs#L41)
   and the positional storage form in
-  [`contracts/voucher/src/storage.rs` — `StoredVoucher`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/storage.rs#L25).
+  [`contracts/voucher/src/storage.rs` — `StoredVoucher`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/storage.rs#L25).
 - It is written by
-  [`contracts/voucher/src/lib.rs` — `VoucherEscrow::fund`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L902),
+  [`contracts/voucher/src/lib.rs` — `VoucherEscrow::fund`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L902),
   indexed as a topic by
-  [`contracts/voucher/src/events.rs` — `VoucherCreated`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/events.rs#L24),
+  [`contracts/voucher/src/events.rs` — `VoucherCreated`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/events.rs#L24),
   and read back per person by
-  [`contracts/receipt/src/lib.rs` — `ReceiptBook::count_for`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/receipt/src/lib.rs#L361).
+  [`contracts/receipt/src/lib.rs` — `ReceiptBook::count_for`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/receipt/src/lib.rs#L361).
 - The privacy rationale, including what this does *not* protect, is
   [Privacy — beneficiary references](../protocol/privacy.md#beneficiary-references).
 

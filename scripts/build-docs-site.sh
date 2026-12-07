@@ -7,7 +7,7 @@
 #
 # Environment:
 #   DOCS_BASE_PATH  the path the site is served under, without a trailing
-#                   slash: "/sci-healthcare-contracts" on <owner>.github.io,
+#                   slash: "/purpose-xyz-sci-healthcare-contracts" on <owner>.github.io,
 #                   "" on a custom domain. Defaults to "/<repository name>".
 #   DOCS_TAGS       space-separated tags to snapshot instead of every release
 #                   tag (vMAJOR.MINOR.PATCH). Set it to "" to build main only.

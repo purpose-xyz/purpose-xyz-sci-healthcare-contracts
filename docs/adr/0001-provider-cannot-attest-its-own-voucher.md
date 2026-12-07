@@ -33,18 +33,18 @@ itself. "It holds an attester role" is not evidence of independence.
 `attest` refuses any attester that equals the voucher's provider, even when the
 registry says that address is an attester:
 
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::attest`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L455)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::attest`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L455)
   checks `registry.is_attester(&attester)` first and then returns
   `VoucherError::NotAuthorized` when `attester == voucher.provider`.
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::claim`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L395)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::claim`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L395)
   is signed by the provider (the `require_auth()` sits in the shared
   `claim_voucher`), so the same address that marks the patient as presented
   cannot confirm delivery.
-- [`contracts/registry/src/lib.rs` — `Registry::is_attester`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/registry/src/lib.rs#L629)
-  and [`Registry::add_attester`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/registry/src/lib.rs#L473)
+- [`contracts/registry/src/lib.rs` — `Registry::is_attester`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/registry/src/lib.rs#L629)
+  and [`Registry::add_attester`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/registry/src/lib.rs#L473)
   are the role check and the admin-only grant the voucher relies on.
 - Covered by
-  [`provider_cannot_attest_its_own_payment`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L1387),
+  [`provider_cannot_attest_its_own_payment`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L1387),
   which gives the provider an attester role first, so the test proves the
   identity check and not merely a missing role.
 
@@ -65,7 +65,7 @@ registry says that address is an attester:
   deliberate: both mean the address may not attest this voucher.
 - Integration tests and demos must use two accounts on the clinic side. The
   seeded demo does, and
-  [`scripts/seed.sh`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/scripts/seed.sh)
+  [`scripts/seed.sh`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/scripts/seed.sh)
   creates separate clinic and attester identities.
 
 ## Alternatives rejected

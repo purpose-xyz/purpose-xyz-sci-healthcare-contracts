@@ -11,9 +11,9 @@ through its whole life on testnet: **fund → claim → attest → settle**. Not
 is installed, which makes it a good fit for workshops.
 
 The other walkthroughs do the same journey with the CLI
-([`scripts/seed.sh`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/scripts/seed.sh))
+([`scripts/seed.sh`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/scripts/seed.sh))
 or the TypeScript SDK
-([`examples/lifecycle.ts`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/examples/lifecycle.ts),
+([`examples/lifecycle.ts`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/examples/lifecycle.ts),
 [Integrating from another app](integration.md)). Here you make every call
 yourself, one form at a time.
 

@@ -3,7 +3,7 @@ title: Contributing
 nav_order: 15
 ---
 
-# Contributing to SCI Healthcare Contracts
+# Contributing to purpose-xyz-sci-healthcare-contracts
 
 Thanks for helping. This repo holds the Soroban contracts, so changes here move
 real escrowed value — the bar is deliberately high.
@@ -246,7 +246,7 @@ Types: `feat`, `fix`, `test`, `docs`, `refactor`, `chore`, `perf`.
 
 ## Documentation site
 
-The [docs site](https://godgift-care.github.io/sci-healthcare-contracts/) is
+The [docs site](https://purpose-xyz/purpose-xyz-sci-healthcare-contracts/) is
 built from `docs/` by `.github/workflows/docs-site.yml`. The root shows `main`,
 and every release tag gets a frozen copy under `/<tag>/` with a banner saying
 which version it is, so a page you change on `main` does not rewrite the docs of

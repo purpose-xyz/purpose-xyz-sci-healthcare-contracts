@@ -40,7 +40,7 @@ Mthibitishaji anaweza kuthibitisha huduma ambayo haikutokea kamwe. Ikiwa mthibit
 
 Kinachopunguza: wathibitishaji huteuliwa na msimamizi na wanaweza kuondolewa; mtoa huduma hawezi kuthibitisha mwenyewe; mfadhili ana kipindi cha saa 72 cha kupinga kabla pesa yoyote kuhamishwa; na kila uthibitisho unahusishwa kwa kudumu kwenye mnyororo, kwa hiyo mthibitishaji asiye mwaminifu anaacha rekodi kamili.
 
-Kinachoboresha: kiwango cha wathibitishaji kwa vocha za thamani kubwa, ili upande mmoja ulioathirika usitoshe. Hili ni [suala lililo wazi](https://github.com/Godgift-care/sci-healthcare-contracts/issues), si kitu kilichojengwa tayari.
+Kinachoboresha: kiwango cha wathibitishaji kwa vocha za thamani kubwa, ili upande mmoja ulioathirika usitoshe. Hili ni [suala lililo wazi](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/issues), si kitu kilichojengwa tayari.
 
 ### Msimamizi
 

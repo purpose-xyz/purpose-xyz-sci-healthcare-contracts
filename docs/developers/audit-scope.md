@@ -5,7 +5,7 @@ nav_order: 14
 
 # Security audit scope and preparation
 
-This document defines what an audit of the SCI Healthcare contracts should cover. It is written for the audit team so the first week is spent testing, not writing the scope.
+This document defines what an audit of the purpose-xyz-sci-healthcare-contracts should cover. It is written for the audit team so the first week is spent testing, not writing the scope.
 
 ## Contracts and commit in scope
 

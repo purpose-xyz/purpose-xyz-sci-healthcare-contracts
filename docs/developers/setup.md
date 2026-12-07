@@ -9,7 +9,7 @@ Three repositories. Build them in this order — the app needs contract addresse
 
 | Repo | What it is |
 | --- | --- |
-| [sci-healthcare-contracts](https://github.com/Godgift-care/sci-healthcare-contracts) | Soroban contracts (Rust) |
+| [purpose-xyz-sci-healthcare-contracts](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts) | Soroban contracts (Rust) |
 | [sci-healthcare-backend](https://github.com/Godgift-care/sci-healthcare-backend) | Event indexer and read API |
 | [sci-healthcare-frontend](https://github.com/Godgift-care/sci-healthcare-frontend) | Web app |
 
@@ -47,7 +47,7 @@ inside that Linux environment, not in a native Windows shell.
    native libraries the build links. A Rust toolchain installed on Windows is a
    different toolchain and does not satisfy `rust-toolchain.toml` here.
 3. Clone into the Linux filesystem, for example
-   `~/src/sci-healthcare-contracts`. A clone under `/mnt/c/...` is slow and
+   `~/purpose-xyz/purpose-xyz-sci-healthcare-contracts`. A clone under `/mnt/c/...` is slow and
    keeps the Windows line endings it was checked out with.
 4. From there [section 1](#1-contracts) works unchanged.
 
@@ -101,8 +101,8 @@ but the rest of the tooling assumes Linux:
 ## 1. Contracts
 
 ```bash
-git clone https://github.com/Godgift-care/sci-healthcare-contracts
-cd sci-healthcare-contracts
+git clone https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts
+cd purpose-xyz-sci-healthcare-contracts
 
 cargo test                                    # 135 tests
 cargo build --target wasm32v1-none --release

@@ -1,4 +1,4 @@
-# Development image for the SCI Healthcare contracts.
+# Development image for the purpose-xyz-sci-healthcare-contracts.
 #
 # Pins every tool to the version CI uses, so a build in the container is the
 # build CI checks:

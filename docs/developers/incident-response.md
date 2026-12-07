@@ -21,7 +21,7 @@ Read-only calls take `--send=no` and need no admin signature. Calls that change 
 
 ## What you cannot do — know this first
 
-- **There is no contract-wide pause.** An emergency pause that can never trap funds is tracked in [#13](https://github.com/Godgift-care/sci-healthcare-contracts/issues/13) and is not built. Until it is, containment is per clinic, per attester and per service, below.
+- **There is no contract-wide pause.** An emergency pause that can never trap funds is tracked in [#13](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/issues/13) and is not built. Until it is, containment is per clinic, per attester and per service, below.
 - **Settled money cannot be recalled.** A voucher whose dispute window has closed can be settled by anyone, and settlement is final.
 - **The admin cannot move escrow anywhere but the two parties.** `resolve_dispute` can only refund the funder or pay the clinic. That limits what an attacker with the admin key can do — and what you can do in response.
 - **The contracts cannot be upgraded in place.** None has an upgrade entry point. A fix ships as a new deployment; see [Recovery](#5-recovery).

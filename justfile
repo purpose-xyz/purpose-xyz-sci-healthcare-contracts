@@ -1,4 +1,4 @@
-# Common tasks for the SCI Healthcare contracts.
+# Common tasks for the purpose-xyz-sci-healthcare-contracts.
 #
 #   just            list the recipes
 #   just check      what CI checks: fmt, clippy and the tests

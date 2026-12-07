@@ -1,6 +1,6 @@
 # Contract Upgrades
 
-Soroban supports upgrading a contract's WASM executable in place while preserving its instance and persistent storage state. This document describes the upgrade procedure, access controls, storage versioning, migration hooks, risks, rollback strategy, and user communication for the SCI Healthcare contracts (`registry`, `voucher`, `receipt`).
+Soroban supports upgrading a contract's WASM executable in place while preserving its instance and persistent storage state. This document describes the upgrade procedure, access controls, storage versioning, migration hooks, risks, rollback strategy, and user communication for the purpose-xyz-sci-healthcare-contracts (`registry`, `voucher`, `receipt`).
 
 ---
 

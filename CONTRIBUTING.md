@@ -1,4 +1,4 @@
-# Contributing to SCI Healthcare Contracts
+# Contributing to purpose-xyz-sci-healthcare-contracts
 
 Thanks for helping. This repo holds the Soroban contracts, so changes here move
 real escrowed value — the bar is deliberately high.
@@ -259,10 +259,10 @@ input validation, authorisation and state checks, not only the happy path.
 
 Only maintainers can push to this repository, and `main` takes changes through
 pull requests only. If `git push` answers `403` or `Permission denied`, the
-push is going to `Godgift-care/sci-healthcare-contracts` instead of your fork.
+push is going to `purpose-xyz/purpose-xyz-sci-healthcare-contracts` instead of your fork.
 
 1. Fork the repository, then clone **your fork**
-   (`gh repo fork Godgift-care/sci-healthcare-contracts --clone` does both).
+   (`gh repo fork purpose-xyz/purpose-xyz-sci-healthcare-contracts --clone` does both).
 2. Create a branch, commit, and `git push -u origin <branch>`.
 3. Open a pull request against `main`.
 
@@ -314,7 +314,7 @@ Types: `feat`, `fix`, `test`, `docs`, `refactor`, `chore`, `perf`.
 
 ## Documentation site
 
-The [docs site](https://godgift-care.github.io/sci-healthcare-contracts/) is
+The [docs site](https://purpose-xyz/purpose-xyz-sci-healthcare-contracts/) is
 built from `docs/` by `.github/workflows/docs-site.yml`. The root shows `main`,
 and every release tag gets a frozen copy under `/<tag>/` with a banner saying
 which version it is, so a page you change on `main` does not rewrite the docs of

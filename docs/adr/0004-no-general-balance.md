@@ -33,27 +33,27 @@ clinic, one service and one expiry, and leaves in exactly two directions.
 The voucher contract has no deposit, no per-user balance, no withdrawal and no
 sweep. Every token movement is tied to a voucher id:
 
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::fund`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L902)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::fund`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L902)
   moves the amount from the funder straight into the contract in the same call
   that writes the voucher; there is no state where the money sits unattached.
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::pay_out`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1183)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::pay_out`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1183)
   sends the net to the stored provider, the attester share to the stored
   attester and the fee to the configured fee account — all three derived from
   the voucher and config, not from the caller.
-- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::pay_back`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1286)
+- [`contracts/voucher/src/lib.rs` — `VoucherEscrow::pay_back`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1286)
   sends the full amount to the stored funder, with no fee.
 - The only counter is an accounting total, not a spendable asset:
-  [`contracts/voucher/src/lib.rs` — `VoucherEscrow::escrow_summary`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L881)
+  [`contracts/voucher/src/lib.rs` — `VoucherEscrow::escrow_summary`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L881)
   returns `(open_escrow, token_balance)`, maintained by
-  [`contracts/voucher/src/storage.rs` — `increase_open_escrow` / `decrease_open_escrow`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/storage.rs#L146).
+  [`contracts/voucher/src/storage.rs` — `increase_open_escrow` / `decrease_open_escrow`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/storage.rs#L146).
   It has no setter and is never consulted to pay anyone.
 - The rule appears in the crate documentation as the first design statement:
-  [`contracts/voucher/src/lib.rs` — module docs, "Why purpose-bound"](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1).
+  [`contracts/voucher/src/lib.rs` — module docs, "Why purpose-bound"](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/lib.rs#L1).
 - The absence is tested as an invariant, not just documented:
   `escrow_summary_tracks_the_settlement_lifecycle`,
   `escrow_summary_tracks_a_refund` and
   `escrow_summary_tracks_each_voucher_and_dispute_resolution` in
-  [`contracts/voucher/src/test.rs`](https://github.com/Godgift-care/sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L167)
+  [`contracts/voucher/src/test.rs`](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/blob/main/contracts/voucher/src/test.rs#L167)
   require `open_escrow == token_balance` after every operation.
 
 ## Consequences

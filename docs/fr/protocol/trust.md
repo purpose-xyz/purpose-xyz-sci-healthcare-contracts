@@ -40,7 +40,7 @@ Un attesteur peut confirmer des soins qui n'ont jamais eu lieu. Si un attesteur 
 
 Ce qui limite : les attesteurs sont nommés par l'administrateur et peuvent être révoqués ; le prestataire ne peut pas attester pour lui-même ; le financeur dispose d'une fenêtre de 72 heures pour contester avant tout mouvement d'argent ; et chaque attestation est attribuable de façon permanente sur la chaîne, donc un attesteur malhonnête laisse un dossier complet.
 
-Ce qui l'améliorerait : un quorum d'attesteurs pour les bons de grande valeur, pour qu'une seule partie compromise ne suffise pas. C'est [un problème ouvert](https://github.com/Godgift-care/sci-healthcare-contracts/issues), pas quelque chose de déjà construit.
+Ce qui l'améliorerait : un quorum d'attesteurs pour les bons de grande valeur, pour qu'une seule partie compromise ne suffise pas. C'est [un problème ouvert](https://github.com/purpose-xyz/purpose-xyz-sci-healthcare-contracts/issues), pas quelque chose de déjà construit.
 
 ### L'administrateur
 
